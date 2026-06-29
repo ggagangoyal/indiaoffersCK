@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Offers</h1>
+<ul>
+  {% for o in offers %}
+    <li><a href="/offers/{{ o.slug }}/">{{ o.title }}</a> — {{ o.merchant.name }}</li>
+  {% endfor %}
+</ul>
+{% endblock %}

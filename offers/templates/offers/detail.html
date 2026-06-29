@@ -1,0 +1,7 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>{{ offer.title }}</h1>
+<p>{{ offer.description }}</p>
+<p>Merchant: {{ offer.merchant.name }} | Category: {{ offer.category.name }}</p>
+<a href="/r/{{ offer.id }}/">Go to deal</a>
+{% endblock %}
