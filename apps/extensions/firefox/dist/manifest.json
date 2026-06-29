@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Cashback Deals (Firefox)",
+  "version": "0.1.0",
+  "action": { "default_popup": "popup.html" },
+  "browser_specific_settings": {
+    "gecko": { "id": "cashback@example.com" }
+  },
+  "permissions": [],
+  "host_permissions": ["<all_urls>"]
+}
