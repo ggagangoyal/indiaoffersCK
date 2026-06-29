@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>My Cashback</h1>
+<table>
+  <tr><th>Status</th><th>Amount</th><th>Currency</th><th>Created</th></tr>
+  {% for t in transactions %}
+    <tr>
+      <td>{{ t.status }}</td>
+      <td>{{ t.amount }}</td>
+      <td>{{ t.currency }}</td>
+      <td>{{ t.created_at }}</td>
+    </tr>
+  {% endfor %}
+</table>
+{% endblock %}
